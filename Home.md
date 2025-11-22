@@ -31,4 +31,4 @@ O **Rent A Car** é uma aplicação de consola em Python que permite:
 
 ---
 
-Se precisares de ajuda, fala com a equipa! 🚗💨
+
