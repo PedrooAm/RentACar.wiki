@@ -42,7 +42,7 @@ Módulos de lógica interna e funcionalidades avançadas.
 
 ---
 
-## 📁 User/
+## User/
 
 Módulos responsáveis por toda a interação do utilizador:
 
@@ -57,7 +57,7 @@ Módulos responsáveis por toda a interação do utilizador:
 - Reconhecimento de administradores (is_admin)
 ---
 
-## 📄 AlugarVeiculo.py
+## AlugarVeiculo.py
 
 Interface/menu do cliente para o processo de aluguer.
 
@@ -86,4 +86,4 @@ Responsável por:
 É o ficheiro que deves executar para iniciar a aplicação.
 ---
 
-[Voltar à página inicial](Home.md)
+> [Voltar à página inicial](Home.md)
