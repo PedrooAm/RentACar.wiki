@@ -3,7 +3,7 @@
 Bem-vindo à Wiki do projeto **Rent A Car**.  
 Aqui encontrarás toda a documentação necessária para entender, instalar, usar e contribuir para o sistema de gestão de aluguer de veículos.
 
-![Imagem de um carro](https://www.flaticon.com/free-icon/sedan_2736918)
+![Imagem de um carro](image.png)
 
 ---
 
