@@ -1,7 +1,8 @@
 # Estrutura do Projeto
 
-Esta secção explica a organização das pastas e ficheiros do Rent A Car.
+![Estrutura](image-2.png)
 
+Esta secção explica a organização das pastas e ficheiros do Rent A Car.
 
 ---
 
