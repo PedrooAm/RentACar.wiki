@@ -1,5 +1,7 @@
 #  Instalação e Execução
 
+![execução](image-1.png)
+
 ##  1. Pré-requisitos
 
 Antes de começar, certifica-te que tens instalado:
