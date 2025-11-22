@@ -19,6 +19,6 @@ git clone https://github.com/PedrooAm/RentACar.git
 cd RentACar
 
 ```
-> [Voltar à página inicial](#wiki-rent-a-car--wiki) 
+> [Voltar à página inicial](#rent-a-car--wiki) 
 
 > [Página Seguinte](Estrutura-do-Projeto#estrutura-do-projeto)
