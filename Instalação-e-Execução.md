@@ -1,6 +1,6 @@
-# ⚙️ Instalação e Execução
+#  Instalação e Execução
 
-## 🚀 1. Pré-requisitos
+##  1. Pré-requisitos
 
 Antes de começar, certifica-te que tens instalado:
 
@@ -10,7 +10,7 @@ Antes de começar, certifica-te que tens instalado:
 
 ---
 
-## 📥 2. Clonar o repositório
+##  2. Clonar o repositório
 
 ```bash
 git clone https://github.com/PedrooAm/RentACar.git
