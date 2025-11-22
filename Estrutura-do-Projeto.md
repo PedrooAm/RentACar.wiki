@@ -86,4 +86,4 @@ Responsável por:
 É o ficheiro que deves executar para iniciar a aplicação.
 ---
 
-
+[Voltar à página inicial](Home.md)
