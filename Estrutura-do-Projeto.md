@@ -1,10 +1,8 @@
 # Estrutura do Projeto
 
-<img src="image-2.png" width="100">
-
-
 Esta secção explica a organização das pastas e ficheiros do Rent A Car.
 
+<img src="image-2.png" width="1000">
 ---
 
 ## Bd/
