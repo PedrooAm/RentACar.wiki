@@ -108,3 +108,7 @@ Estas relações garantem integridade e permitem consultas cruzadas, como:
 > [!NOTE] 
 > A estrutura apresentada corresponde à base de dados final utilizada no projeto.  
 > A tabela `sqlite_sequence` é gerada automaticamente pelo SQLite para gerir o valor dos IDs autoincrementados e não é relevante para o modelo lógico do sistema.
+
+---
+
+> [Voltar à página inicial](/PedrooAm/RentACar/wiki#rent-a-car--wiki)

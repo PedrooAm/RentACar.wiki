@@ -87,4 +87,6 @@ Responsável por:
 É o ficheiro que deves executar para iniciar a aplicação.
 ---
 
+> [Página Seguinte](Base-de-Dados#base-de-dados)
+
 > [Voltar à página inicial](/PedrooAm/RentACar/wiki#rent-a-car--wiki)
