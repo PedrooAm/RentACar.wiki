@@ -1,6 +1,7 @@
 #  Instalação e Execução
 
-![execução](image-1.png)
+<img src="image-1.png" width="100">
+
 
 ##  1. Pré-requisitos
 
