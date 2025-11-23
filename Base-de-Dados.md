@@ -3,6 +3,8 @@
 A base de dados desenvolvida para este projeto tem como objetivo gerir de forma organizada todas as informações relacionadas com o sistema de **aluguer de carros**, incluindo utilizadores, veículos, reservas, pagamentos e manutenções.  
 Foi implementada em **SQLite**, por ser leve, integrada e ideal para aplicações de pequena a média escala.
 
+![Base de Dados](image-3.png)
+
 ---
 
 ## Estrutura Geral
