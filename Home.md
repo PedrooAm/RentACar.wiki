@@ -3,7 +3,7 @@
 Bem-vindo à Wiki do projeto **Rent A Car**.  
 Aqui encontrarás toda a documentação necessária para entender, instalar, usar e contribuir para o sistema de gestão de aluguer de veículos.
 
-<img src="image.png" width="48">
+<img src="image.png" width="200">
 
 
 ---
