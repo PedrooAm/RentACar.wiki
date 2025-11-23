@@ -1,6 +1,6 @@
 # Documentação RentACar
 
 - [[Home]]
-- [[Instalação e Execução]]
+- [[Instalacao e Execucao]]
 - [[Estrutura do Projeto]]
 - [[Base de Dados]]
