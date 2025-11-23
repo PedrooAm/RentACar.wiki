@@ -32,15 +32,15 @@ E irá aparecera algo como:
        MENU RENT A CAR
 ==============================
 
-Utilizador: N▒o autenticado
+Utilizador: Não autenticado
 
 1 - Criar Conta
-2 - Iniciar Sess▒o
+2 - Iniciar Sessão
 3 - Fechar Programa
 
-Por favor, escolha uma op▒▒o:
+Por favor, escolha uma opção:
 
-**(Atenção, recomendamos a que corra o código num IDE (Visual Studio etc..), pois na consola pode vir a não funcionar).**
+**(Atenção, recomendamos a que corra o código num IDE (Visual Studio etc..) ou no Cmd, pois na consola bash do git pode vir a não funcionar).**
 
 ```
 > [Voltar à página inicial](/PedrooAm/RentACar/wiki#rent-a-car--wiki) 
