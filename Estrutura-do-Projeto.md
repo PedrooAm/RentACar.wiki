@@ -1,6 +1,7 @@
 # Estrutura do Projeto
 
-![Estrutura](image-2.png)
+<img src="image-2.png" width="100">
+
 
 Esta secção explica a organização das pastas e ficheiros do Rent A Car.
 
