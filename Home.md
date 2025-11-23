@@ -26,7 +26,6 @@ O **Rent A Car** é uma aplicação de consola em Python que permite:
 - [Instalação e Execução](Instalacao-e-Execucao)
 - [Estrutura do Projeto](Estrutura-do-Projeto)
 - [Base de Dados](Base-de-Dados)
-- [Equipa](Equipa)
 
 ---
  
