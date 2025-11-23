@@ -2,7 +2,7 @@
 
 Esta secção explica a organização das pastas e ficheiros do Rent A Car.
 
-<img src="image-2.png" width="1000">
+<img src="image-2.png" width="500">
 ---
 
 ## Bd/
