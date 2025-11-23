@@ -68,7 +68,7 @@ Este ficheiro:
 
 ---
 
-## 📄 rent_a_car.py
+## rent_a_car.py
 
 O ficheiro principal do sistema.
 
